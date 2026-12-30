@@ -4,7 +4,7 @@
 
 **AI • Modern Web • Open Source | University of Moratuwa**
 
-[![Website](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white)](https://kavindamihiran.vercel.app/)
+[![Website](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white)](https://kavindamihiran.me/)
 [![Instagram](https://img.shields.io/badge/@m__i__hiran-000?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/m_i_hiran)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kavindamihiran/)
 
